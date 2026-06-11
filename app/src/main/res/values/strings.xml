@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">A209110_NurfarhanahBintiMislan_NazatulAini_Project2</string>
+    <string name="nameOwner">Farhanah</string>
+    <string name="nameMe">Farhanah Mislan</string>
+    <string name="passwordOwner">1234</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="myEmail">farhanah@gmail.com</string>
+    <string name="phone">Phone</string>
+    <string name="myPhone">0123456789</string>
+    <string name="expand_more">See more</string>
+    <string name="check_in">Check In</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="journal">Journal</string>
+
+    <string-array name="journal_titles">
+        <item>My Self Discovery</item>
+        <item>New Year New Version of Me</item>
+        <item>Unexpected Day TT</item>
+    </string-array>
+
+    <string-array name="notifications_list">
+        <item>Dont forget to write your journal today!</item>
+        <item>Youre on a streak!</item>
+    </string-array>
+
+    <string-array name="mood_list">
+        <item>Happy!</item>
+        <item>Calm~</item>
+        <item>Neutral-_-</item>
+        <item>Sad TT</item>
+        <item>Angry `-`</item>
+        <item>Tired *_*</item>
+    </string-array>
+</resources>

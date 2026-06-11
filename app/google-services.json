@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067197491788",
+    "project_id": "feelio-41c67",
+    "storage_bucket": "feelio-41c67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067197491788:android:c127895260c364c4d522e9",
+        "android_client_info": {
+          "package_name": "com.example.a209110_nurfarhanahbintimislan_nazatulaini_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4D_dzVyi1E94VFc0Sc8PC7XilPNJMrh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
